@@ -26,9 +26,7 @@ body {
 /* Style the game title with the page's clean system UI heading stack. */
 
 h1 {
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   text-align: center;
-  color: var(--ink);
 }
 
 /* Position the introductory text beneath the title. */
@@ -53,7 +51,7 @@ body > p {
   /* Keep the two columns side by side */
   flex-wrap: nowrap;
   justify-content: center;
-  align-items: Center;
+  align-items: center;
   gap: 20px;
 }
 
@@ -134,9 +132,9 @@ div#dhtmlgoodies_listOfItems div ul {
 
 #dhtmlgoodies_listOfItems div p {
   /* Heading above left column */
-  margin: 0px;
+  margin: 0;
   font-weight: bold;
-  padding-left: 0px;
+  padding-left: 0;
   background-color: var(--line);
   color: var(--ink);
   margin-bottom: 5px;
@@ -204,7 +202,7 @@ div#dhtmlgoodies_mainContainer {
 
 #dhtmlgoodies_mainContainer > div > p {
   display: block;
-  margin: 0px;
+  margin: 0;
   padding: 5px;
   font-weight: bold;
   background-color: var(--zone-color, var(--line));

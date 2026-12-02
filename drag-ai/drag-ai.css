@@ -2,8 +2,8 @@
 
 :root {
   box-sizing: border-box;
-  padding-top: env(safe-area-inset-top,0px);
-  padding-bottom: env(safe-area-inset-bottom,0px);
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
   --bg: #141b21;
   --surface: #1d2730;
   --ink: #e8eef2;
@@ -20,12 +20,12 @@
 /* Keep anchor jumps clear of the device safe area. */
 
 html {
-  scroll-padding-top: env(safe-area-inset-top,0px);
+  scroll-padding-top: env(safe-area-inset-top, 0px);
 }
 
 /* Use border-box dimensions for every activity element. */
 
-*,*::before,*::after {
+*, *::before, *::after {
   box-sizing: inherit;
 }
 
@@ -35,7 +35,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font-family: "Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-family: "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", sans-serif;
   line-height: 1.4;
 }
 
@@ -45,12 +45,6 @@ main {
   max-width: 920px;
   margin: 0 auto;
   padding: 28px 18px 40px;
-}
-
-/* Override the shared display face with a clean system UI face for game headings. */
-
-h1, h2 {
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
 /* Align the page title, description, and score area across the header. */
@@ -66,10 +60,6 @@ header {
 
 h1 {
   margin: 0;
-  font-size: clamp(1.8rem,5vw,2.8rem);
-  font-weight: 800;
-  letter-spacing: -.02em;
-  line-height: 1.05;
 }
 
 .sub {
@@ -103,7 +93,7 @@ h1 {
 }
 
 .stat span {
-  font-size: .85rem;
+  font-size: 0.85rem;
   color: var(--muted);
 }
 
@@ -127,7 +117,7 @@ h1 {
   flex-wrap: wrap;
   gap: 10px;
   margin-bottom: 22px;
-  transition: border-color .15s;
+  transition: border-color 0.15s;
 }
 
 .bank-title {
@@ -169,7 +159,7 @@ h1 {
 }
 
 .chip.dragging {
-  opacity: .35;
+  opacity: 0.35;
 }
 
 .chip.selected {
@@ -200,7 +190,7 @@ h1 {
 
 /* Turn off the error shake when the device requests reduced motion. */
 
-@media (prefers-reduced-motion:reduce) {
+@media (prefers-reduced-motion: reduce) {
   .chip.shake {
     animation: none;
   }
@@ -210,13 +200,13 @@ h1 {
 
 .zones {
   display: grid;
-  grid-template-columns: repeat(3,1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 14px;
 }
 
 /* Stack answer categories on narrow screens. */
 
-@media (max-width:700px) {
+@media (max-width: 700px) {
   .zones {
     grid-template-columns: 1fr;
   }
@@ -234,7 +224,7 @@ h1 {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  transition: background .15s,transform .15s;
+  transition: background 0.15s, transform 0.15s;
 }
 
 .zone[data-cat="Brass"] {
@@ -253,22 +243,19 @@ h1 {
 
 .zone h2 {
   margin: 0;
-  font-size: 1.3rem;
-  font-weight: 800;
-  color: var(--c);
   display: flex;
   justify-content: space-between;
   align-items: baseline;
 }
 
 .zone h2 small {
-  font-size: .9rem;
+  font-size: 0.9rem;
   font-weight: 600;
   color: var(--muted);
 }
 
 .zone.over {
-  background: color-mix(in srgb,var(--c) 14%,var(--surface));
+  background: color-mix(in srgb, var(--c) 14%, var(--surface));
   transform: scale(1.015);
 }
 

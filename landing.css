@@ -1,61 +1,4 @@
-/* Dark-only portfolio palette, typography scale, shadows, and motion tokens. */
-
-:root {
-  --bg-gradient-onyx: linear-gradient(to bottom right, #3c3c3c 3%, #252526 97%);
-  /* Gradient between VS Code border and panel tones. */
-  --bg-gradient-jet: linear-gradient(to bottom right, rgba(60, 60, 60, .25) 3%, transparent 100%), #252526;
-  /* Subtle layered VS Code panel surface. */
-  --border-gradient-onyx: linear-gradient(to bottom right, #3c3c3c 0%, rgba(60, 60, 60, 0) 50%);
-  /* Subtle VS Code panel border gradient. */
-  --text-gradient-yellow: linear-gradient(to right, #4fc1ff, #3794ff);
-  /* VS Code light-blue to accent-blue heading gradient. */
-  --jet: #3c3c3c;
-  /* VS Code panel border gray. */
-  --onyx: #252526;
-  /* VS Code sidebar surface. */
-  --eerie-black2: #252526;
-  /* VS Code panel surface. */
-  --smoky-black: #1e1e1e;
-  /* VS Code editor background. */
-  --white1: #ffffff;
-  /* High-contrast white. */
-  --white2: #d4d4d4;
-  /* VS Code default foreground text. */
-  --orange-yellow-crayola: #007acc;
-  /* VS Code blue interaction accent. */
-  --vegas-gold: #4fc1ff;
-  /* VS Code light-blue syntax accent. */
-  --light-gray: #cccccc;
-  /* VS Code secondary foreground tone. */
-  --light-gray70: rgba(204, 204, 204, .7);
-  /* Translucent secondary foreground tone. */
-  --ff-poppins: 'Poppins', sans-serif;
-  /* portfolio typeface. */
-  --fs1: 24px;
-  /* largest heading size. */
-  --fs2: 18px;
-  /* section heading size. */
-  --fs4: 16px;
-  /* standard body size. */
-  --fs6: 14px;
-  /* small body size. */
-  --fs8: 12px;
-  /* smallest label size. */
-  --fw300: 300;
-  /* light font weight. */
-  --fw400: 400;
-  /* regular font weight. */
-  --fw500: 500;
-  /* medium font weight. */
-  --fw600: 600;
-  /* semibold font weight. */
-  --shadow1: -4px 8px 24px hsla(0, 0%, 0%, .25);
-  /* small surface shadow. */
-  --shadow2: 0px 16px 30px hsla(0, 0%, 0%, .25);
-  /* medium surface shadow. */
-  --shadow5: 0px 24px 80px hsla(0, 0%, 0%, .25);
-  /* largest surface shadow. */
-}
+/* Site-wide palette and type tokens are defined in style.css. */
 
 /* Reset margins and use border-box sizing throughout the portfolio. */
 
@@ -64,7 +7,6 @@
 *::after {
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
 }
 
 li {
@@ -84,16 +26,6 @@ img {
   outline-color: var(--orange-yellow-crayola);
 }
 
-html {
-  font-family: var(--ff-poppins);
-}
-
-/* Set the portfolio canvas and its page-wide base typography. */
-
-body {
-  background: var(--smoky-black);
-}
-
 main {
   margin: 15px 12px;
   margin-bottom: 75px;
@@ -101,10 +33,10 @@ main {
 }
 
 article {
-  background: var(--eerie-black2);
+  background: var(--eerie-black-2);
   border: 1px solid var(--jet);
   border-radius: 20px;
-  box-shadow: var(--shadow1);
+  box-shadow: var(--shadow-1);
   z-index: 1;
   padding: 15px;
 }
@@ -125,25 +57,6 @@ article.active {
   100% {
     opacity: 1;
   }
-}
-
-.h2,
-.h3,
-.h4 {
-  color: var(--white2);
-  text-transform: capitalize;
-}
-
-.h2 {
-  font-size: var(--fs1);
-}
-
-.h3 {
-  font-size: var(--fs2);
-}
-
-.h4 {
-  font-size: var(--fs4);
 }
 
 .article-title {
@@ -212,11 +125,10 @@ article.active {
 }
 
 .info-content .name {
-  color: var(--white2);
   font-size: var(--type-display);
-  font-weight: var(--fw600);
+  font-weight: var(--font-weight-600);
   letter-spacing: -.03em;
-  line-height: 1.1;
+  line-height: 1.12;
   margin: 0 0 8px;
 }
 
@@ -224,7 +136,7 @@ article.active {
   color: var(--light-gray);
   background: transparent;
   font-size: var(--type-body);
-  font-weight: var(--fw400);
+  font-weight: var(--font-weight-400);
   width: auto;
   padding: 2px 0;
   line-height: 1.5;
@@ -246,7 +158,7 @@ article.active {
   border: 1px solid var(--jet);
   border-radius: 18px;
   background: var(--bg-gradient-onyx);
-  box-shadow: var(--shadow2);
+  box-shadow: var(--shadow-2);
 }
 
 .profile-identity {
@@ -282,15 +194,6 @@ article.active {
   max-width: 72ch;
 }
 
-/* Keep the biography copy readable without adding an extra section gap. */
-
-.about-text {
-  color: var(--light-gray);
-  font-size: var(--type-body);
-  font-weight: var(--fw300);
-  line-height: 1.7;
-}
-
 .about-text p {
   margin: 0;
   padding: 0;
@@ -323,7 +226,7 @@ article.active {
   padding: 20px;
   background: var(--border-gradient-onyx);
   border-radius: 14px;
-  box-shadow: var(--shadow2);
+  box-shadow: var(--shadow-2);
   z-index: 1;
 }
 
@@ -357,7 +260,7 @@ article.active {
 .service-item-title {
   margin: 0;
   font-size: clamp(1rem, 4vw, 1.25rem);
-  font-weight: var(--fw400);
+  font-weight: var(--font-weight-400);
   text-transform: capitalize;
   line-height: 1.2;
   white-space: nowrap;
@@ -368,7 +271,7 @@ article.active {
 .table-wrapper {
   background: var(--border-gradient-onyx);
   border-radius: 14px;
-  box-shadow: var(--shadow2);
+  box-shadow: var(--shadow-2);
   position: relative;
   z-index: 1;
   overflow-x: auto;
@@ -386,7 +289,7 @@ article.active {
 .resume-table {
   width: 100%;
   border-collapse: collapse;
-  font-size: var(--fs6);
+  font-size: var(--font-size-6);
   text-align: left;
 }
 
@@ -399,8 +302,8 @@ article.active {
 
 .resume-table thead th {
   color: var(--orange-yellow-crayola);
-  font-size: var(--fs8);
-  font-weight: var(--fw500);
+  font-size: var(--font-size-8);
+  font-weight: var(--font-weight-500);
   text-transform: uppercase;
   letter-spacing: .5px;
   border-bottom: 1px solid var(--jet);
@@ -409,7 +312,7 @@ article.active {
 
 .resume-table tbody td {
   color: var(--light-gray);
-  font-weight: var(--fw300);
+  font-weight: var(--font-weight-300);
   border-bottom: 1px solid var(--jet);
 }
 
@@ -418,8 +321,8 @@ article.active {
 }
 
 .resume-table tbody td:first-child {
-  color: var(--white2);
-  font-weight: var(--fw400);
+  color: var(--white-2);
+  font-weight: var(--font-weight-400);
 }
 
 .resume-table tbody td:last-child {
@@ -458,8 +361,8 @@ article.active {
   .resume-table tbody td::before {
     content: attr(data-label);
     display: block;
-    color: var(--light-gray70);
-    font-size: var(--fs8);
+    color: var(--light-gray-70);
+    font-size: var(--font-size-8);
     text-transform: uppercase;
     margin-bottom: 2px;
   }
@@ -472,11 +375,11 @@ article.active {
 
 @media (min-width: 580px) {
   :root {
-    --fs1: 32px;
-    --fs2: 24px;
-    --fs4: 18px;
-    --fs6: 15px;
-    --fs8: 12px;
+    --font-size-1: 32px;
+    --font-size-2: 24px;
+    --font-size-4: 18px;
+    --font-size-6: 15px;
+    --font-size-8: 12px;
   }
   article {
     width: min(520px, 100%);
@@ -484,7 +387,7 @@ article.active {
     padding: 30px;
   }
   .article-title {
-    font-weight: var(--fw600);
+    font-weight: var(--font-weight-600);
     padding-bottom: 15px;
   }
   .article-title::after {
@@ -515,12 +418,12 @@ article.active {
 
 @media (min-width: 1024px) {
   :root {
-    --shadow1: -4px 8px 24px hsla(0, 0%, 0%, .125);
-    --shadow2: 0px 16px 30px hsla(0, 0%, 0%, .125);
+    --shadow-1: -4px 8px 24px hsla(0, 0%, 0%, .125);
+    --shadow-2: 0px 16px 30px hsla(0, 0%, 0%, .125);
   }
   article {
     width: min(1100px, 100%);
-    box-shadow: var(--shadow5);
+    box-shadow: var(--shadow-5);
   }
   main {
     margin-bottom: 60px;
@@ -604,29 +507,11 @@ article.active {
   }
 }
 
-/* Keep a clear scale from the resume name to its section and card headings. */
-
-.main-content .info-content .name {
-  font-size: var(--type-display);
-  line-height: 1.12;
-}
-
-.main-content .article-title {
-  font-size: var(--type-section-title);
-  line-height: 1.25;
-}
-
-.main-content .experience-title,
-.main-content .projects-title {
-  font-size: 1.25rem;
-  line-height: 1.3;
-}
-
 /* Match the resume table's Poppins face and regular weight while keeping the card labels compact. */
 
 .main-content .service-item-title {
-  font-family: var(--ff-poppins);
-  font-weight: var(--fw400);
+  font-family: var(--font-poppins);
+  font-weight: var(--font-weight-400);
   font-size: clamp(1rem, 4vw, 1.25rem);
   line-height: 1.2;
   text-align: left;
@@ -650,7 +535,7 @@ article.active {
   background: var(--bg-gradient-jet);
   border: 1px solid var(--jet);
   border-radius: 14px;
-  box-shadow: var(--shadow2);
+  box-shadow: var(--shadow-2);
 }
 
 /* Show a local preview image for each project's screenshot area. */
@@ -660,7 +545,7 @@ article.active {
   overflow: hidden;
   border: 1px solid var(--jet);
   border-radius: 10px;
-  background: var(--eerie-black2);
+  background: var(--eerie-black-2);
 }
 
 .about .project-icon-box img {
@@ -683,16 +568,10 @@ article.active {
 
 .about .project-item-title {
   margin: 0;
-  font-family: var(--ff-poppins);
-  font-size: var(--type-card-title);
-  line-height: 1.25;
 }
 
 .about .project-item-text {
   margin: 0;
-  color: var(--light-gray);
-  font-size: var(--type-small);
-  line-height: 1.6;
 }
 
 /* Keep project call-to-action type aligned with the global button style. */

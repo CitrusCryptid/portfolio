@@ -8,20 +8,14 @@
   margin-bottom: 24px;
 }
 
-.contact-page h1 {
-  font-size: var(--type-page-title, 2.5rem);
-}
-
 .contact-intro {
   margin-top: 14px;
-  color: var(--light-gray, #ccc);
-  line-height: 1.75;
 }
 
 .contact-list {
   max-width: 700px;
   list-style: none;
-  border-top: 1px solid var(--jet, #3c3c3c);
+  border-top: 1px solid var(--jet);
 }
 
 .contact-list li {
@@ -29,16 +23,16 @@
   grid-template-columns: 110px minmax(0, 1fr);
   gap: 12px;
   padding: 18px 4px;
-  border-bottom: 1px solid var(--jet, #3c3c3c);
+  border-bottom: 1px solid var(--jet);
 }
 
 .contact-label {
-  color: var(--white2, #d4d4d4);
+  color: var(--white-2);
   font-weight: 600;
 }
 
 .contact-list a {
-  color: var(--vegas-gold, #4fc1ff);
+  color: var(--vegas-gold);
   text-underline-offset: 4px;
   overflow-wrap: anywhere;
 }

@@ -6,15 +6,21 @@ body {
   box-sizing: border-box;
 }
 
-.quiz-container,
-.quiz-container * {
+.quiz-container {
   color: #f9f4f4;
   font-family: inherit;
   font-size: 1.6rem;
   text-shadow: 0 1px 2px #000d, 0 0 8px #0009, 0 0 20px #0006;
 }
 
-/* Use a clean system UI face for the quiz title and any semantic headings. */
+.quiz-container :where(:not(h1, h2, h3, h4, h5, h6, p)) {
+  color: #f9f4f4;
+  font-family: inherit;
+  font-size: 1.6rem;
+  text-shadow: 0 1px 2px #000d, 0 0 8px #0009, 0 0 20px #0006;
+}
+
+/* Keep table column labels in a clean system UI face. */
 
 .quiz-container :is(th, caption) {
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -44,9 +50,9 @@ body {
 /* Style quiz action buttons, including hover, disabled, and focus states. */
 
 .quiz-container button,
-.quiz-container input[type=button] {
+.quiz-container input[type="button"] {
   color: #151a3d;
-  background: #8B94A3;
+  background: #8b94a3;
   text-shadow: none;
   font-weight: 600;
   font-size: 2.5rem;
@@ -58,7 +64,7 @@ body {
 }
 
 .quiz-container button:hover,
-.quiz-container input[type=button]:hover {
+.quiz-container input[type="button"]:hover {
   background: whitesmoke;
   color: black;
   transform: translateX(10px);
@@ -73,7 +79,7 @@ body {
   height: 60px;
   cursor: pointer;
   accent-color: #2a7de1;
-  padding: 0px;
+  padding: 0;
 }
 
 /* Align answer labels with the larger radio controls. */
@@ -89,7 +95,7 @@ body {
 
 /* Give answer-entry fields a consistent readable surface and full-width layout. */
 
-.quiz-container input:not([type=button]),
+.quiz-container input:not([type="button"]),
 .quiz-container textarea {
   color: #000;
   background: #fff;
