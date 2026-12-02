@@ -37,10 +37,6 @@
   --focus-ring: #8bd7ff;
   --light-gray: #cccccc;
   --light-gray-70: rgba(204, 204, 204, .7);
-  --font-poppins: var(--font-ui);
-  --font-size-1: 24px;
-  --font-size-2: 18px;
-  --font-size-4: 16px;
   --font-size-6: 14px;
   --font-size-8: 12px;
   --font-weight-300: 300;
@@ -86,6 +82,14 @@
 
 :where(h6) {
   font-size: var(--type-label);
+}
+
+/* Keep the homepage name as the display-level heading in the global type system. */
+
+:where(.display-title) {
+  font-size: var(--type-display);
+  letter-spacing: -.03em;
+  line-height: 1.12;
 }
 
 /* Give paragraphs one shared typeface, color, size, weight, and reading rhythm. */
@@ -196,6 +200,24 @@
 .page-header h1 {
   max-width: 800px;
   margin: 0 0 10px;
+}
+
+/* Keep section-level H1s in project pages aligned with the site's section heading scale. */
+
+.project-page h1 {
+  font-size: var(--type-section-title);
+}
+
+.project-page .project-hero h1 {
+  font-size: var(--type-page-title);
+}
+
+.project-page .section-heading > h1 + h2 {
+  font-size: var(--type-card-title);
+}
+
+.project-page .section-heading > h1 {
+  margin: 0 0 6px;
 }
 
 .section-heading {

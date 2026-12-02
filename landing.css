@@ -125,10 +125,6 @@ article.active {
 }
 
 .info-content .name {
-  font-size: var(--type-display);
-  font-weight: var(--font-weight-600);
-  letter-spacing: -.03em;
-  line-height: 1.12;
   margin: 0 0 8px;
 }
 
@@ -257,15 +253,6 @@ article.active {
   text-align: left;
 }
 
-.service-item-title {
-  margin: 0;
-  font-size: clamp(1rem, 4vw, 1.25rem);
-  font-weight: var(--font-weight-400);
-  text-transform: capitalize;
-  line-height: 1.2;
-  white-space: nowrap;
-}
-
 /* Experience table layout, cell typography, borders, and row hover state. */
 
 .table-wrapper {
@@ -375,9 +362,6 @@ article.active {
 
 @media (min-width: 580px) {
   :root {
-    --font-size-1: 32px;
-    --font-size-2: 24px;
-    --font-size-4: 18px;
     --font-size-6: 15px;
     --font-size-8: 12px;
   }
@@ -507,17 +491,6 @@ article.active {
   }
 }
 
-/* Match the resume table's Poppins face and regular weight while keeping the card labels compact. */
-
-.main-content .service-item-title {
-  font-family: var(--font-poppins);
-  font-weight: var(--font-weight-400);
-  font-size: clamp(1rem, 4vw, 1.25rem);
-  line-height: 1.2;
-  text-align: left;
-  white-space: nowrap;
-}
-
 /* Keep project summaries visible and arranged in one reusable card column. */
 
 .about .project-list {
@@ -601,9 +574,6 @@ article.active {
   }
   .about .project-icon-box {
     flex-basis: auto;
-  }
-  .main-content .info-content .name {
-    font-size: clamp(1.5rem, 7vw, 1.9rem);
   }
   .info-content {
     align-items: flex-start;

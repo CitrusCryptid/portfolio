@@ -109,7 +109,8 @@
 .type-display-sample {
   font-size: var(--type-display);
   font-weight: 600;
-  line-height: 1.25;
+  letter-spacing: -.03em;
+  line-height: 1.12;
 }
 
 .type-page-sample {
