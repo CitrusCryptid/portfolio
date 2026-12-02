@@ -1,13 +1,3 @@
-.contact-page {
-  width: min(850px, 100%);
-  margin: 20px auto 75px;
-  padding: clamp(20px, 4vw, 36px);
-}
-
-.contact-page header {
-  margin-bottom: 24px;
-}
-
 .contact-intro {
   margin-top: 14px;
 }
@@ -38,10 +28,6 @@
 }
 
 @media (max-width: 480px) {
-  .contact-page {
-    margin: 8px auto 48px;
-    padding: 16px;
-  }
   .contact-list li {
     grid-template-columns: 1fr;
     gap: 4px;

@@ -1,41 +1,5 @@
-.animation-page {
-  max-width: 1120px;
-  margin: 20px auto 75px;
-  padding: clamp(14px, 3vw, 32px);
-}
-
-.animation-header {
-  padding: clamp(20px, 4vw, 34px);
-  border: 1px solid var(--jet);
-  border-radius: 18px;
-  background: linear-gradient(140deg, #29292b, #1e1e1e 75%);
-}
-
-.animation-header h1 {
-  margin: 0 0 10px;
-}
-
-.lead,
-.section-intro {
-  max-width: 850px;
-}
-
-.lead {
-  margin: 0;
-}
-
-
-
 .content-section {
   margin-top: clamp(38px, 6vw, 64px);
-}
-
-.section-heading {
-  margin-bottom: 18px;
-}
-
-.section-intro {
-  margin: 10px 0 0;
 }
 
 .content-card,
@@ -180,17 +144,6 @@
 }
 
 @media (max-width: 600px) {
-  .animation-page {
-    margin-top: 8px;
-    padding: 8px;
-  }
-  .video-player {
-    padding: 6px;
-    border-radius: 12px;
-  }
-  .animation-header {
-    padding: 20px;
-  }
   .script-list, .storyboard-list, .reference-list {
     padding: 16px 24px;
   }

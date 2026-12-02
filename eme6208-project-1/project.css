@@ -5,15 +5,6 @@
   background: #fff;
 }
 
-.hero-copy h1 {
-  margin: 0 0 16px;
-}
-
-.hero-copy > p:last-child {
-  max-width: 75ch;
-  margin: 0;
-}
-
 /* Logo showcase styles */
 
 .logo-frame {
@@ -89,10 +80,6 @@
 
 .cover-showcase {
   margin-top: clamp(44px, 7vw, 76px);
-}
-
-.section-heading {
-  margin-bottom: 22px;
 }
 
 .cover-grid {
@@ -174,15 +161,6 @@
 }
 
 @media (max-width: 700px) {
-  .project-page {
-    margin-top: 8px;
-    padding: 10px;
-  }
-  .project-hero {
-    grid-template-columns: 1fr;
-    padding: 22px;
-    gap: 20px;
-  }
   .cover-row {
     grid-template-columns: minmax(0, 1fr);
   }

@@ -1,17 +1,3 @@
-.website-page {
-  width: min(900px, 100%);
-  margin: 20px auto 75px;
-  padding: clamp(18px, 3vw, 30px);
-}
-
-.page-header {
-  margin-bottom: 24px;
-}
-
-.page-header h1 {
-  max-width: 760px;
-}
-
 .website-copy {
   max-width: 780px;
 }
@@ -177,10 +163,6 @@
 }
 
 @media (max-width: 600px) {
-  .website-page {
-    margin: 8px auto 48px;
-    padding: 12px;
-  }
   .type-specimens {
     grid-template-columns: 1fr;
   }

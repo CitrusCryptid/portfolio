@@ -1,58 +1,5 @@
-.gibbons-page {
-  max-width: 1100px;
-  margin: 20px auto 75px;
-  padding: clamp(12px, 2vw, 22px);
-}
-
-.video-player {
-  margin: 0 auto 20px;
-  padding: 10px;
-  background: var(--bg-gradient-jet);
-  border: 1px solid var(--jet);
-  border-radius: 16px;
-}
-
-.video-player video {
-  display: block;
-  width: 100%;
-  max-height: 78vh;
-  background: #000;
-  border-radius: 10px;
-}
-
-.gibbons-header {
-  margin: 28px 0;
-  padding: clamp(22px, 4vw, 38px);
-  border: 1px solid var(--jet);
-  border-radius: 18px;
-  background: var(--bg-gradient-blue-panel);
-}
-
-.gibbons-header h1 {
-  max-width: 800px;
-  margin: 8px 0 12px;
-}
-
-.gibbons-lead,
-.gibbons-section-heading > p:last-child {
-  max-width: 75ch;
-  margin: 0;
-}
-
 .gibbons-section {
   margin-top: clamp(36px, 6vw, 58px);
-}
-
-.gibbons-section-heading {
-  margin-bottom: 18px;
-}
-
-.gibbons-section-heading h2 {
-  margin: 6px 0 10px;
-}
-
-.gibbons-section-heading h3 {
-  margin: 24px 0 10px;
 }
 
 .gibbons-disclosure {
@@ -166,12 +113,6 @@
 }
 
 @media (max-width: 600px) {
-  .gibbons-page {
-    width: 100%;
-  }
-  .gibbons-header {
-    margin: 18px 0;
-  }
   .gibbons-disclosure summary {
     padding-left: 14px;
   }

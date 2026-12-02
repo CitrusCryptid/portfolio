@@ -189,6 +189,28 @@
   margin-top: 1rem;
 }
 
+.page-header {
+  margin: 0 0 24px;
+}
+
+.page-header h1 {
+  max-width: 800px;
+  margin: 0 0 10px;
+}
+
+.section-heading {
+  margin-bottom: 18px;
+}
+
+.section-heading h2 {
+  margin: 0;
+}
+
+.section-heading > p:last-child {
+  max-width: 75ch;
+  margin-top: 10px;
+}
+
 .brand-kicker,
 .eyebrow,
 .column-label,
@@ -273,8 +295,18 @@
   background: var(--bg-gradient-blue-panel);
 }
 
+.project-hero h1 {
+  max-width: 800px;
+  margin: 0 0 16px;
+}
+
 .hero-copy {
   max-width: 800px;
+}
+
+.hero-copy > p:last-child {
+  max-width: 75ch;
+  margin: 0;
 }
 
 /* Shared video player */
@@ -289,9 +321,22 @@
 .video-player video {
   display: block;
   width: 100%;
+  aspect-ratio: 16 / 9;
   max-height: 78vh;
   border-radius: 10px;
   background: #000;
+}
+
+@media (max-width: 700px) {
+  .project-page {
+    margin-top: 8px;
+    padding: 10px;
+  }
+
+  .project-hero {
+    padding: 22px;
+    gap: 20px;
+  }
 }
 
 .video-facts {
