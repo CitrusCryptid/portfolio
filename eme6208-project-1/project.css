@@ -61,23 +61,28 @@
 
 .cover-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: start;
-  gap: clamp(16px, 3vw, 28px);
+  gap: clamp(22px, 4vw, 36px);
 }
 
-.cover-card {
-  margin: 0;
-  padding: clamp(12px, 2vw, 20px);
+.cover-row {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: clamp(22px, 4vw, 44px);
+  padding: clamp(16px, 3vw, 30px);
   border: 1px solid var(--jet, #3c3c3c);
   border-radius: 18px;
   background: var(--bg-gradient-jet, linear-gradient(135deg, #29292b, #1c1c1d));
 }
 
+.cover-card {
+  margin: 0;
+}
+
 .cover-card img {
   display: block;
-  width: min(100%, 430px);
-  max-height: 680px;
+  width: min(100%, 400px);
+  max-height: 580px;
   margin: 0 auto;
   object-fit: contain;
   border-radius: 8px;
@@ -97,6 +102,21 @@
 .cover-card figcaption span:first-child {
   color: #f2c94c;
   font-weight: 600;
+}
+
+.cover-copy h3 {
+  margin: 0 0 16px;
+  font-size: 1.35rem;
+}
+
+.cover-copy > p:not(.eyebrow) {
+  margin: 0 0 16px;
+  color: var(--light-gray, #d4d4d4);
+  line-height: 1.8;
+}
+
+.cover-copy > p:last-child {
+  margin-bottom: 0;
 }
 
 .reflection-block {
@@ -141,6 +161,9 @@
     padding: 22px;
     gap: 20px;
   }
+  .cover-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
   .portfolio-logo {
     width: min(100%, 360px);
     margin: 0 auto;
@@ -148,9 +171,6 @@
 }
 
 @media (max-width: 540px) {
-  .cover-grid {
-    grid-template-columns: 1fr;
-  }
   .cover-card img {
     max-height: none;
   }
